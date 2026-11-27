@@ -1,8 +1,8 @@
 # Bargain Beacon — Black Friday deal finder
 
-[![Black Friday deal finder](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/c/black-friday-deal-finder-01)
-[![Rank](https://make.fun/badge/black-friday-deal-finder-01/Kkajasd/black-friday-deal-finder-20261127/rank.svg)](https://make.fun/c/black-friday-deal-finder-01)
-[![Reward](https://make.fun/badge/black-friday-deal-finder-01/Kkajasd/black-friday-deal-finder-20261127/reward.svg)](https://make.fun/c/black-friday-deal-finder-01)
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/Kkajasd/black-friday-deal-finder-20261127/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/Kkajasd/black-friday-deal-finder-20261127/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
 Bargain Beacon is a static Black Friday and Cyber Monday deal finder: 31 real deals across 9 categories and 6 stores, each with its product, store, store link, sale price, usual price, discount and the time its price was checked — plus an honest verdict on whether it is really a deal (new low, strong price, or routine sale, with the evidence).
 
